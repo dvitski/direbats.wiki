@@ -21,5 +21,5 @@ Direbats are neutral by default, however they will attack you if you attack them
 Direbats will find and go after item entities nearby and pick them up. A Direbat will drop its held item if it takes damage in any way, or targets an entity.
 
 ### Hanging
-Direbats will hang from blocks, as if to sleep. If a player goes near a Direbat in this state, the Direbat will leave its hanging position and attack the player. The distance at which this happens is 4 blocks when sneaking, or 8 blocks otherwise.  
+Direbats will hang from blocks, as if to sleep. If a player goes near a Direbat in this state, the Direbat will leave its hanging position and attack the player. The distance at which this happens is 8 blocks.  
 In their hanging state, if a Direbat is holding a food item, it will eat the item.
